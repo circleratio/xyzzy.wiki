@@ -20,7 +20,7 @@
 * [文字列の長さを数える](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E6%96%87%E5%AD%97%E5%88%97%E3%81%AE%E9%95%B7%E3%81%95%E3%82%92%E6%95%B0%E3%81%88%E3%82%8B)
 * [分割](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E5%88%86%E5%89%B2)
 	* [文字列を区切り文字で分割する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E5%8C%BA%E5%88%87%E3%82%8A%E6%96%87%E5%AD%97%E3%81%A7%E5%88%86%E5%89%B2%E3%81%99%E3%82%8B)
-	* [文字列をl, n, m, ...文字目で分割する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92l-n-m-...%E6%96%87%E5%AD%97%E7%9B%AE%E3%81%A7%E5%88%86%E5%89%B2%E3%81%99%E3%82%8B)
+	* [文字列をl, n, m, ...文字目で分割する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92l-n-m-%E6%96%87%E5%AD%97%E7%9B%AE%E3%81%A7%E5%88%86%E5%89%B2%E3%81%99%E3%82%8B)
 	* [カンマ区切りの文字列を扱う](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E3%82%AB%E3%83%B3%E3%83%9E%E5%8C%BA%E5%88%87%E3%82%8A%E3%81%AE%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E6%89%B1%E3%81%86)
 * [変換](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E5%A4%89%E6%8F%9B)
 	* [文字列を整数に変換する (to_i)](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E6%95%B4%E6%95%B0%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B-to_i)
