@@ -11,7 +11,7 @@
 	* [カレントバッファを得る](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%82%92%E5%BE%97%E3%82%8B)
 	* [表示オプションを設定する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E8%A1%A8%E7%A4%BA%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
 	* [バッファを読み取り専用にする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%82%92%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E5%B0%82%E7%94%A8%E3%81%AB%E3%81%99%E3%82%8B)
-	* [バッファが更新されても，バッファを閉じる際に確認しない](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%81%8C%E6%9B%B4%E6%96%B0%E3%81%95%E3%82%8C%E3%81%A6%E3%82%82%EF%BC%8C%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%82%92%E9%96%89%E3%81%98%E3%82%8B%E9%9A%9B%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%97%E3%81%AA%E3%81%84)
+	* [バッファが更新されても，バッファを閉じる際に確認しない](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%81%8C%E6%9B%B4%E6%96%B0%E3%81%95%E3%82%8C%E3%81%A6%E3%82%82%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%82%92%E9%96%89%E3%81%98%E3%82%8B%E9%9A%9B%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%97%E3%81%AA%E3%81%84)
 * [バッファ内での操作](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E5%86%85%E3%81%A7%E3%81%AE%E6%93%8D%E4%BD%9C)
 	* [テキストを挿入する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%92%E6%8C%BF%E5%85%A5%E3%81%99%E3%82%8B)
 	* [カレントバッファにファイルを読み込む](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%88%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%81%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%82%80)
@@ -26,7 +26,7 @@
 		* [バッファ先頭に移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E5%85%88%E9%A0%AD%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
 		* [バッファ末尾に移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E6%9C%AB%E5%B0%BE%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
 		* [バッファ内の任意の位置へ移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E5%86%85%E3%81%AE%E4%BB%BB%E6%84%8F%E3%81%AE%E4%BD%8D%E7%BD%AE%E3%81%B8%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
-		* [行頭、行末へ移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E8%A1%8C%E9%A0%AD%E3%80%81%E8%A1%8C%E6%9C%AB%E3%81%B8%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
+		* [行頭、行末へ移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E8%A1%8C%E9%A0%AD%E8%A1%8C%E6%9C%AB%E3%81%B8%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
 		* [行内で任意のカラム位置に移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E8%A1%8C%E5%86%85%E3%81%A7%E4%BB%BB%E6%84%8F%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%A0%E4%BD%8D%E7%BD%AE%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
 		* [前後の行に移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E5%89%8D%E5%BE%8C%E3%81%AE%E8%A1%8C%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
 		* [指定された行に移動する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%90%E3%83%83%E3%83%95%E3%82%A1)#%E6%8C%87%E5%AE%9A%E3%81%95%E3%82%8C%E3%81%9F%E8%A1%8C%E3%81%AB%E7%A7%BB%E5%8B%95%E3%81%99%E3%82%8B)
@@ -282,11 +282,12 @@ Emacs Lisp では search-forward や search-backward などいくつかの関数
 ```
 
 ## カーソル位置で文字列のマッチを行う
-||!検索方向||!正規表現||!関数
-||前方||あり||looking-at
-||前方||なし||looking-for
-||後方||あり||自前で用意すること
-||後方||なし||looking-back
+|検索方向|正規表現|関数|
+----|----|----
+|前方|あり|looking-at|
+|前方|なし|looking-for|
+|後方|あり|自前で用意すること|
+|後方|なし|looking-back|
 ```
 (defun check-parenthesis-at-bol ()
   (interactive)
