@@ -22,6 +22,7 @@
 	* [実数を有理数に変換する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%AE%9F%E6%95%B0%E3%82%92%E6%9C%89%E7%90%86%E6%95%B0%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B)
 * [乱数を生成する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E4%B9%B1%E6%95%B0%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B)
 * [数を調べる](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%95%B0%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
+	* [ある値(or リスト)が min...max の範囲に入っているかどうかを調べる](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E3%81%82%E3%82%8B%E5%80%A4or-%E3%83%AA%E3%82%B9%E3%83%88%E3%81%8C-minmax-%E3%81%AE%E7%AF%84%E5%9B%B2%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%81%A9%E3%81%86%E3%81%8B%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
 	* [数値の符号を調べる](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%95%B0%E5%80%A4%E3%81%AE%E7%AC%A6%E5%8F%B7%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
 * [算法](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E7%AE%97%E6%B3%95)
 	* [最小公倍数、最大公約数を求める](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0%E6%9C%80%E5%A4%A7%E5%85%AC%E7%B4%84%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B)
@@ -266,8 +267,10 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 ```
 
 ## 実数を有理数に変換する
+```
 (rational 0.33)
 => 11072963/33554432
+```
 
 # 乱数を生成する
 ```
@@ -276,7 +279,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 ```
 
 # 数を調べる
-	#ある値(or リスト)が min...max の範囲に入っているかどうかを調べる
+## ある値(or リスト)が min...max の範囲に入っているかどうかを調べる
 ```
 (defun range-check (min max val)
   (let ((cmp (lambda (v)
