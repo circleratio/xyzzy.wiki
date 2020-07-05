@@ -4,10 +4,6 @@
 * [キー設定](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%82%AD%E3%83%BC%E8%A8%AD%E5%AE%9A)
 * [ルールに基づいて色付けする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%84%E3%81%A6%E8%89%B2%E4%BB%98%E3%81%91%E3%81%99%E3%82%8B)
 * [静的(static)補完](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E9%9D%99%E7%9A%84static%E8%A3%9C%E5%AE%8C)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%23%E7%95%A5%E8%AA%9E%E3%82%92%E5%85%A5%E5%8A%9B%E3%81%97%E3%81%A6-c-x-c-h)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%23%E3%81%99%E3%82%8B%E3%81%A8%E5%B1%95%E9%96%8B%E5%BD%A2%E3%82%92%E8%81%9E%E3%81%84%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%AE%E3%81%A7%E5%85%A5%E5%8A%9B%E3%81%99%E3%82%8B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%23m-x-write-abbrev-file-%E3%81%A7%E4%BF%9D%E5%AD%98)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%23%E6%AC%A1%E5%9B%9E%E4%BB%A5%E9%99%8D%E3%81%AF%E7%95%A5%E8%AA%9E%E3%81%AE%E7%9B%B4%E5%BE%8C%E3%81%AB%E5%8D%8A%E8%A7%92%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%82%92%E5%85%A5%E5%8A%9B%E3%81%99%E3%82%8B%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B)
 * [動的(dynamic)補完](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E5%8B%95%E7%9A%84dynamic%E8%A3%9C%E5%AE%8C)
 * [ファイル読み込み時に、自動的にモードを設定する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF%E6%99%82%E3%81%AB%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
 
