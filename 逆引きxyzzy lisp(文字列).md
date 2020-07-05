@@ -9,7 +9,7 @@
 * [部分文字列操作](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E9%83%A8%E5%88%86%E6%96%87%E5%AD%97%E5%88%97%E6%93%8D%E4%BD%9C)
 	* [部分文字列を取り出す](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E9%83%A8%E5%88%86%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99)
 	* [部分文字列を置き換える](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E9%83%A8%E5%88%86%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E7%BD%AE%E3%81%8D%E6%8F%9B%E3%81%88%E3%82%8B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%23%E6%96%87%E5%AD%97%E5%88%97%E6%AF%94%E8%BC%83)
+* [文字列比較](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E6%96%87%E5%AD%97%E5%88%97%E6%AF%94%E8%BC%83)
 	* [等しいかどうかを調べる](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E7%AD%89%E3%81%97%E3%81%84%E3%81%8B%E3%81%A9%E3%81%86%E3%81%8B%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
 	* [辞書順で比較する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E8%BE%9E%E6%9B%B8%E9%A0%86%E3%81%A7%E6%AF%94%E8%BC%83%E3%81%99%E3%82%8B)
 * [逐次処理](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%96%87%E5%AD%97%E5%88%97)#%E9%80%90%E6%AC%A1%E5%87%A6%E7%90%86)
@@ -167,7 +167,7 @@ xyzzy lisp には substring というほぼ同機能の関数もあるが，Comm
 => "Apple Lemon Orange"
 ```
 
-#文字列比較
+# 文字列比較
 ## 等しいかどうかを調べる
 ```
 (string-equal "あいう" "あいう")
