@@ -1,31 +1,3 @@
-# 目次
-* [数の表現](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%95%B0%E3%81%AE%E8%A1%A8%E7%8F%BE)
-	* [2進数・8進数・16進数で数値を扱うには](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#2%E9%80%B2%E6%95%B08%E9%80%B2%E6%95%B016%E9%80%B2%E6%95%B0%E3%81%A7%E6%95%B0%E5%80%A4%E3%82%92%E6%89%B1%E3%81%86%E3%81%AB%E3%81%AF)
-	* [数値を2進数・8進数・10進数・16進数表現の文字列に変換するには](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%95%B0%E5%80%A4%E3%82%922%E9%80%B2%E6%95%B08%E9%80%B2%E6%95%B010%E9%80%B2%E6%95%B016%E9%80%B2%E6%95%B0%E8%A1%A8%E7%8F%BE%E3%81%AE%E6%96%87%E5%AD%97%E5%88%97%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF)
-	* [浮動小数点数値の精度を指定する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%B5%AE%E5%8B%95%E5%B0%8F%E6%95%B0%E7%82%B9%E6%95%B0%E5%80%A4%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%82%92%E6%8C%87%E5%AE%9A%E3%81%99%E3%82%8B)
-	* [複素数](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E8%A4%87%E7%B4%A0%E6%95%B0)
-* [ビット演算](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E3%83%93%E3%83%83%E3%83%88%E6%BC%94%E7%AE%97)
-	* [任意のビット位置の値を参照する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E4%BB%BB%E6%84%8F%E3%81%AE%E3%83%93%E3%83%83%E3%83%88%E4%BD%8D%E7%BD%AE%E3%81%AE%E5%80%A4%E3%82%92%E5%8F%82%E7%85%A7%E3%81%99%E3%82%8B)
-	* [1または0のビット個数を数える](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#1%E3%81%BE%E3%81%9F%E3%81%AF0%E3%81%AE%E3%83%93%E3%83%83%E3%83%88%E5%80%8B%E6%95%B0%E3%82%92%E6%95%B0%E3%81%88%E3%82%8B)
-* [算術演算](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E7%AE%97%E8%A1%93%E6%BC%94%E7%AE%97)
-	* [絶対値を求める](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E7%B5%B6%E5%AF%BE%E5%80%A4%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B)
-	* [三角関数を計算する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0%E3%82%92%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B)
-	* [対数を計算する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%AF%BE%E6%95%B0%E3%82%92%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B)
-	* [べき乗を計算する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E3%81%B9%E3%81%8D%E4%B9%97%E3%82%92%E8%A8%88%E7%AE%97%E3%81%99%E3%82%8B)
-	* [平方根を求める](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%B9%B3%E6%96%B9%E6%A0%B9%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B)
-* [変換](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%A4%89%E6%8F%9B)
-	* [切り上げ](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%88%87%E3%82%8A%E4%B8%8A%E3%81%92)
-	* [切り捨て](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%88%87%E3%82%8A%E6%8D%A8%E3%81%A6)
-	* [四捨五入](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%9B%9B%E6%8D%A8%E4%BA%94%E5%85%A5)
-	* [分数を小数にする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%88%86%E6%95%B0%E3%82%92%E5%B0%8F%E6%95%B0%E3%81%AB%E3%81%99%E3%82%8B)
-	* [小数を分数にする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%B0%8F%E6%95%B0%E3%82%92%E5%88%86%E6%95%B0%E3%81%AB%E3%81%99%E3%82%8B)
-	* [実数を有理数に変換する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E5%AE%9F%E6%95%B0%E3%82%92%E6%9C%89%E7%90%86%E6%95%B0%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E4%B9%B1%E6%95%B0%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E6%95%B0%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
-	* [数値の符号を調べる](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%95%B0%E5%80%A4%E3%81%AE%E7%AC%A6%E5%8F%B7%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
-* [算法](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E7%AE%97%E6%B3%95)
-	* [最小公倍数、最大公約数を求める](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0%E6%9C%80%E5%A4%A7%E5%85%AC%E7%B4%84%E6%95%B0%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B)
-	* [素因数分解をする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%E7%B4%A0%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3%E3%82%92%E3%81%99%E3%82%8B)
 
 # 数の表現
 ## 2進数・8進数・16進数で数値を扱うには
@@ -269,13 +241,13 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 (rational 0.33)
 => 11072963/33554432
 
-#乱数を生成する
+# 乱数を生成する
 ```
 (random 100)
 => 42
 ```
 
-#数を調べる
+# 数を調べる
 	#ある値(or リスト)が min...max の範囲に入っているかどうかを調べる
 ```
 (defun range-check (min max val)
