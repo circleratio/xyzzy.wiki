@@ -1,14 +1,6 @@
-# 目次
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E6%95%B0%E3%81%AE%E8%A1%A8%E7%8F%BE)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E3%83%93%E3%83%83%E3%83%88%E6%BC%94%E7%AE%97)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E7%AE%97%E8%A1%93%E6%BC%94%E7%AE%97)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E5%A4%89%E6%8F%9B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E4%B9%B1%E6%95%B0%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E6%95%B0%E3%82%92%E8%AA%BF%E3%81%B9%E3%82%8B)
-* [](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E6%95%B0%E5%80%A4)#%23%E7%AE%97%E6%B3%95)
 
-#数の表現
-	#2進数・8進数・16進数で数値を扱うには
+# 数の表現
+	# 2進数・8進数・16進数で数値を扱うには
 それぞれ以下のように記述する．
 ```
 #b0111
@@ -21,7 +13,7 @@
 => 65535
 ```
 
-	#数値を2進数・8進数・10進数・16進数表現の文字列に変換するには
+	# 数値を2進数・8進数・10進数・16進数表現の文字列に変換するには
 それぞれ以下のように記述する．
 ```
 (format t "binary ~B" 32)
@@ -41,7 +33,7 @@
    nil
 ```
 
-	#浮動小数点数値の精度を指定する
+	# 浮動小数点数値の精度を指定する
 xyzzy では float, double それぞれに相当する区別がある．
 double を指定する方法は次の通り．
 ```
@@ -49,7 +41,7 @@ double を指定する方法は次の通り．
 => 0.1234d0
 ```
 
-	#複素数
+	# 複素数
 実数部と虚数部を指定して複素数を表現。
 ```
 (setq a (complex 0 1))
@@ -84,7 +76,7 @@ conjugate は共役複素数を求める。
 => 1.570796
 ```
 
-#ビット演算
+# ビット演算
 	#and, or, not, xor, シフト演算
 logand, logior, lognot, logxor がそれぞれ AND, OR, NOT, XOR となる．
 
@@ -100,7 +92,7 @@ logand, logior, lognot, logxor がそれぞれ AND, OR, NOT, XOR となる．
 
 emacs lisp には lsh があるが，xyzzy lisp にはない．
 
-	#任意のビット位置の値を参照する
+	# 任意のビット位置の値を参照する
 ```
 (logbitp 0 #b0001)
 => t
@@ -109,7 +101,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => nil
 ```
 
-	#1または0のビット個数を数える
+	# 1または0のビット個数を数える
 引数に正の値を指定すると 1 の個数を返し，負の値を指定すると 0 の個数を返す．
 ```
 (logcount #b00111)
@@ -119,7 +111,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => 2
 ```
 
-#算術演算
+# 算術演算
 	#除算の商と余りを求める
 商だけを求めるなら次のようにする．
 ```
@@ -143,13 +135,13 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => (3 1)
 ```
 
-	#絶対値を求める
+	# 絶対値を求める
 ```
 (abs -1)
 => 1
 ```
 
-	#三角関数を計算する
+	# 三角関数を計算する
 ```
 (sin (/ pi 2.0))
 => 1.0d0
@@ -161,7 +153,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => 0.9999999999999999d0
 ```
 
-	#対数を計算する
+	# 対数を計算する
 ```
 (log 100 10)
 => 2.0
@@ -173,20 +165,20 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => 2.302585
 ```
 
-	#べき乗を計算する
+	# べき乗を計算する
 ```
 (expt 2 10)
 => 1024
 ```
 
-	#平方根を求める
+	# 平方根を求める
 ```
 (sqrt 100)
 => 10.0
 ```
 
-#変換
-	#切り上げ
+# 変換
+	# 切り上げ
 プラス方向の整数に丸める．
 ```
 (ceiling 1.5)
@@ -196,7 +188,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 -1
 ```
 
-	#切り捨て
+	# 切り捨て
 小数点以下を切り捨てるなら truncate, マイナス方向の整数に丸めるなら floor．
 両者は負の値の場合の結果が異なる．
 ```
@@ -213,7 +205,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 -1
 ```
 
-	#四捨五入
+	# 四捨五入
 近いほうの整数に丸める．
 0.5の場合は偶数方向にまとめる．
 ```
@@ -230,7 +222,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 -1
 ```
 
-	#分数を小数にする
+	# 分数を小数にする
 ```
 (/ 3 2)
 => 3/2
@@ -239,13 +231,13 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => 1.5
 ```
 
-	#小数を分数にする
+	# 小数を分数にする
 ```
 (rationalize 1.5)
 => 3/2
 ```
 
-	#実数を有理数に変換する
+	# 実数を有理数に変換する
 (rational 0.33)
 => 11072963/33554432
 
@@ -266,7 +258,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
       (funcall cmp val))))
 ```
 
-	#数値の符号を調べる
+	# 数値の符号を調べる
 ```
 (signum 10)
 => 1
@@ -278,8 +270,8 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => -1
 ```
 
-#算法
-	#最小公倍数、最大公約数を求める
+# 算法
+	# 最小公倍数、最大公約数を求める
 ```
 (lcm 2 4 6)
 => 12
@@ -288,7 +280,7 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 => 2
 ```
 
-	#素因数分解をする
+	# 素因数分解をする
 ```
 (defun prime-factor (n d)
   (let ((max (truncate (sqrt n))))
@@ -303,4 +295,3 @@ emacs lisp には lsh があるが，xyzzy lisp にはない．
 (prime-factor 65535 2)
 => (3 5 17 257)
 ```
-
