@@ -34,10 +34,10 @@
 ```
 
 # ディレクトリ名を変更する
-[[ファイル名を変更する|逆引きxyzzy lisp(ファイルアクセス)#l9]]に同じ．
+[ファイル名を変更する|逆引きxyzzy lisp(ファイルアクセス)](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9)#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)に同じ．
 
 # ディレクトリの詳細情報を得る
-[[ファイルの詳細情報を得る|逆引きxyzzy lisp(ファイルアクセス)#l13]]に同じ．
+[ファイルの詳細情報を取得する|逆引きxyzzy lisp(ファイルアクセス)](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9)#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E8%A9%B3%E7%B4%B0%E6%83%85%E5%A0%B1%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B)に同じ．
 
 # ディレクトリのファイルモードを変更する
 できない．
@@ -76,16 +76,16 @@ directory関数を使う．
 => ("testib2c.log")
 ```
 指示できるオプションは以下の通り．
-:absolute:結果をフルパスで取得する．
-:recursive:サブディレクトリを検索する．
-:depth:recursive指定時の再帰の深さ．
-:wild:ワイルドカード指定．リストも可．
-:file-only:ファイルのみ検索．
-:directory-only:ディレクトリのみ検索．
-:show-dots:ディレクトリとして "./" と "../" を加える．
-:count:表示されるファイルの個数を制限する．
-:callback:見つかったファイルを引数にして funcall する．
-:file-info:ファイル属性を取得する．get-file-info で得られるものと同じ．
+- absolute:結果をフルパスで取得する．
+- recursive:サブディレクトリを検索する．
+- depth:recursive指定時の再帰の深さ．
+- wild:ワイルドカード指定．リストも可．
+- file-only:ファイルのみ検索．
+- directory-only:ディレクトリのみ検索．
+- show-dots:ディレクトリとして "./" と "../" を加える．
+- count:表示されるファイルの個数を制限する．
+- callback:見つかったファイルを引数にして funcall する．
+- file-info:ファイル属性を取得する．get-file-info で得られるものと同じ．
 
 # ディレクトリ内のファイル名のソート(大文字・小文字の区別あり)
 ```
