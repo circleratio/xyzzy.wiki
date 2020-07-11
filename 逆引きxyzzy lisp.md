@@ -247,7 +247,7 @@ UTF-8N あたりにしておくのがよいように思う．
 (si:www-url-encode (map-internal-to-utf-8 "あいうえお"))
 => "%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A"
 
-(map-euc-to-internal (si:www-url-decode "%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A"))
+(map-utf-8-to-internal (si:www-url-decode "%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A"))
 => "あいうえお"
 ```
 
