@@ -242,12 +242,12 @@ xyzzy -e "(load-file \"c:/temp/test.l\")"
 
 ## URLエンコード/デコードする
 標準では Shift_JIS としてエンコードする．
-EUCあたりにしておくのがよいように思う．
+UTF-8N あたりにしておくのがよいように思う．
 ```
-(si:www-url-encode (map-internal-to-euc "あいうえお"))
-=> "%A4%A2%A4%A4%A4%A6%A4%A8%A4%AA"
+(si:www-url-encode (map-internal-to-utf-8 "あいうえお"))
+=> "%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A"
 
-(map-euc-to-internal (si:www-url-decode "%A4%A2%A4%A4%A4%A6%A4%A8%A4%AA"))
+(map-euc-to-internal (si:www-url-decode "%E3%81%82%E3%81%84%E3%81%86%E3%81%88%E3%81%8A"))
 => "あいうえお"
 ```
 
