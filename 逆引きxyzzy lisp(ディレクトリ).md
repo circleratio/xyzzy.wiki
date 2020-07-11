@@ -76,16 +76,16 @@ directory関数を使う．
 => ("testib2c.log")
 ```
 指示できるオプションは以下の通り．
-- absolute:結果をフルパスで取得する．
-- recursive:サブディレクトリを検索する．
-- depth:recursive指定時の再帰の深さ．
-- wild:ワイルドカード指定．リストも可．
-- file-only:ファイルのみ検索．
-- directory-only:ディレクトリのみ検索．
-- show-dots:ディレクトリとして "./" と "../" を加える．
-- count:表示されるファイルの個数を制限する．
-- callback:見つかったファイルを引数にして funcall する．
-- file-info:ファイル属性を取得する．get-file-info で得られるものと同じ．
+- **absolute**: 結果をフルパスで取得する．
+- **recursive**: サブディレクトリを検索する．
+- **depth**: recursive指定時の再帰の深さ．
+- **wild**: ワイルドカード指定．リストも可．
+- **file-only**: ファイルのみ検索．
+- **directory-only**: ディレクトリのみ検索．
+- **show-dots**: ディレクトリとして "./" と "../" を加える．
+- **count**: 表示されるファイルの個数を制限する．
+- **callback**: 見つかったファイルを引数にして funcall する．
+- **file-info**: ファイル属性を取得する．get-file-info で得られるものと同じ．
 
 # ディレクトリ内のファイル名のソート(大文字・小文字の区別あり)
 ```
