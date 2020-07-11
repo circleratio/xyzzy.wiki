@@ -3,6 +3,7 @@
 * [キーワードへの色づけ](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%81%B8%E3%81%AE%E8%89%B2%E3%81%A5%E3%81%91)
 * [キー設定](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%82%AD%E3%83%BC%E8%A8%AD%E5%AE%9A)
 * [ルールに基づいて色付けする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%84%E3%81%A6%E8%89%B2%E4%BB%98%E3%81%91%E3%81%99%E3%82%8B)
+* [正規表現で動的に色付けする](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%8F%BE%E3%81%A7%E5%8B%95%E7%9A%84%E3%81%AB%E8%89%B2%E4%BB%98%E3%81%91%E3%81%99%E3%82%8B)
 * [静的(static)補完](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E9%9D%99%E7%9A%84static%E8%A3%9C%E5%AE%8C)
 * [動的(dynamic)補完](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E5%8B%95%E7%9A%84dynamic%E8%A3%9C%E5%AE%8C)
 * [ファイル読み込み時に、自動的にモードを設定する](https://github.com/circleratio/xyzzy/wiki/%E9%80%86%E5%BC%95%E3%81%8Dxyzzy-lisp(%E3%83%A2%E3%83%BC%E3%83%89)#%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF%E6%99%82%E3%81%AB%E8%87%AA%E5%8B%95%E7%9A%84%E3%81%AB%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
@@ -167,6 +168,14 @@ syntax-table の定義を書き換える。
   (set-syntax-end-multi-comment *test-mode-syntax-table* "*/")
   (set-syntax-start-c++-comment *test-mode-syntax-table* #\/)
   (set-syntax-end-c++-comment *test-mode-syntax-table* #\LFD))
+```
+
+# 正規表現で動的に色付けする
+```
+(make-local-variable 'regexp-keyword-list)
+(setq regexp-keyword-list
+  (compile-regexp-keyword-list
+   '(("^・.+$" t (:keyword 0 :bold) t)))))
 ```
 
 # 静的(static)補完
